@@ -1,6 +1,6 @@
 <!-- Profile README: github.com/kaifsakes. Facts here match muhammadkaif.work. -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E&height=140&section=header&text=Muhammad%20Kaif&fontSize=40&fontColor=fff&fontAlignY=38&desc=Embedded%20Systems%20%26%20AI%20Engineer%20%C2%B7%20Pakistan&descAlignY=60&descSize=16" alt="Muhammad Kaif, Embedded Systems & AI Engineer, Pakistan" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E&height=140&section=header&text=Muhammad%20Kaif&fontSize=40&fontColor=fff&fontAlignY=38&desc=Embedded%20Systems%20and%20AI%20Engineer%20%C2%B7%20Pakistan&descAlignY=60&descSize=16" alt="Muhammad Kaif, Embedded Systems & AI Engineer, Pakistan" width="100%" />
 
 I write firmware and build edge-AI and medical-wearable systems, from board bring-up and RTOS drivers to BLE, IoT dashboards and models that run on the device. Open to roles and ready to relocate.
 
