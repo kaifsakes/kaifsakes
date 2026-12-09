@@ -6,6 +6,10 @@ I write firmware and build edge-AI and medical-wearable systems, from board brin
 
 **[muhammadkaif.work](https://muhammadkaif.work)** · [LinkedIn](https://www.linkedin.com/in/kaifsake) · [Hire me](mailto:hire@muhammadkaif.work) · [Collaborate](mailto:partner@muhammadkaif.work) · [Request CV](https://muhammadkaif.work/cv)
 
+## Open source
+
+**[fieldloop](https://github.com/kaifsakes/fieldloop)**: from datasheet to field-verified firmware. A Claude Code playbook, agent team and skills for sensor research loops. You describe the sensor, the controller and the pattern you want to find; Claude agents read the datasheets, build the logging firmware, labelling app, dashboard and a bit-exact emulator, search the data, validate, ship over the air and check every field alarm against the emulator.
+
 ## Now
 
 **Embedded Systems Engineer at ChipMango** (Aug 2026 – present). Previously Technical Project Manager at Geocell Canada and Firmware Team Lead at MachaDev Engineering.
